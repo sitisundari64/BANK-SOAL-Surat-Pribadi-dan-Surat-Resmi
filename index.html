@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bank Soal Bahasa Indonesia – Surat Pribadi & Surat Resmi | Kelas VII</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1F3864;
+    --blue: #2E75B6;
+    --blue-light: #D6EAF8;
+    --blue-mid: #AED6F1;
+    --gold: #C7A84F;
+    --gold-light: #FDF6E3;
+    --lots-bg: #E8F5E9;
+    --lots-border: #4CAF50;
+    --lots-text: #1B5E20;
+    --mots-bg: #FFF8E1;
+    --mots-border: #FFC107;
+    --mots-text: #E65100;
+    --hots-bg: #FBE9E7;
+    --hots-border: #FF5722;
+    --hots-text: #BF360C;
+    --kunci-bg: #E3F2FD;
+    --kunci-border: #1565C0;
+    --bg: #F7F9FB;
+    --white: #FFFFFF;
+    --text: #1A1A2E;
+    --text-muted: #5A6478;
+    --border: #D0D7E2;
+    --shadow: 0 2px 16px rgba(31,56,100,0.08);
+    --radius: 10px;
+    --radius-lg: 16px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  /* ── HEADER ── */
+  .site-header {
+    background: var(--navy);
+    color: white;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+  }
+  .header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 32px;
+    gap: 16px;
+  }
+  .header-brand { display: flex; align-items: center; gap: 14px; }
+  .header-badge {
+    background: var(--gold);
+    color: var(--navy);
+    font-family: 'Fira Code', monospace;
+    font-weight: 500;
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  .header-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    line-height: 1.2;
+  }
+  .header-sub {
+    font-size: 12px;
+    color: rgba(255,255,255,0.65);
+    margin-top: 1px;
+  }
+  .header-watermark {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    text-align: right;
+    line-height: 1.5;
+  }
+  .header-watermark strong { color: var(--gold); display: block; font-size: 13px; }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, #2c4e8a 60%, var(--blue) 100%);
+    color: white;
+    padding: 60px 32px 48px;
+    text-align: center;
+  }
+  .hero-eyebrow {
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 46px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    letter-spacing: -0.01em;
+  }
+  .hero h1 em { color: var(--gold); font-style: normal; }
+  .hero-desc {
+    font-size: 16px;
+    color: rgba(255,255,255,0.8);
+    max-width: 600px;
+    margin: 0 auto 32px;
+  }
+
+  /* INFO CARDS */
+  .info-strip {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .info-chip {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .info-chip span.label { color: rgba(255,255,255,0.55); }
+  .info-chip strong { color: white; }
+
+  /* ── LEGEND ── */
+  .legend-bar {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 32px;
+  }
+  .legend-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+  }
+  .legend-title { font-size: 12px; color: var(--text-muted); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
+  .legend-items { display: flex; flex-wrap: wrap; gap: 10px; }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .legend-dot {
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ── NAV TABS ── */
+  .nav-tabs {
+    background: var(--white);
+    border-bottom: 2px solid var(--border);
+    position: sticky;
+    top: 57px;
+    z-index: 90;
+  }
+  .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    overflow-x: auto;
+    gap: 0;
+    padding: 0 24px;
+    scrollbar-width: none;
+  }
+  .nav-inner::-webkit-scrollbar { display: none; }
+  .nav-tab {
+    padding: 14px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    font-family: 'Source Sans 3', sans-serif;
+  }
+  .nav-tab:hover { color: var(--blue); }
+  .nav-tab.active { color: var(--navy); border-bottom-color: var(--blue); }
+  .tab-count {
+    background: var(--blue-light);
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 20px;
+    font-family: 'Fira Code', monospace;
+  }
+  .nav-tab.active .tab-count { background: var(--navy); color: white; }
+
+  /* ── MAIN CONTENT ── */
+  .main { max-width: 1200px; margin: 0 auto; padding: 32px 24px 80px; }
+
+  .section-panel { display: none; }
+  .section-panel.active { display: block; }
+
+  .section-header {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--border);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .section-title-group {}
+  .section-tag {
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--blue);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .section-desc {
+    font-size: 13px;
+    color: var(--text-muted);
+    background: var(--blue-light);
+    border-left: 3px solid var(--blue);
+    padding: 8px 14px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 10px;
+    max-width: 600px;
+  }
+  .section-stats { display: flex; gap: 12px; flex-wrap: wrap; }
+  .stat-pill {
+    background: var(--navy);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-family: 'Fira Code', monospace;
+  }
+
+  /* ── SOAL CARD ── */
+  .soal-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    margin-bottom: 20px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+  .soal-card:hover { box-shadow: var(--shadow); }
+
+  .soal-header {
+    display: grid;
+    grid-template-columns: 52px 1fr auto;
+    align-items: center;
+    padding: 14px 20px;
+    gap: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .soal-no {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--navy);
+    text-align: center;
+    line-height: 1;
+  }
+  .soal-meta { display: flex; flex-direction: column; gap: 3px; }
+  .soal-indikator { font-size: 12.5px; color: var(--text-muted); font-style: italic; }
+  .soal-bloom { font-size: 12px; color: var(--navy); font-weight: 600; font-family: 'Fira Code', monospace; }
+  .level-badge {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 0.04em;
+    font-family: 'Fira Code', monospace;
+    white-space: nowrap;
+  }
+  .badge-lots { background: var(--lots-bg); color: var(--lots-text); border: 1.5px solid var(--lots-border); }
+  .badge-mots { background: var(--mots-bg); color: var(--mots-text); border: 1.5px solid var(--mots-border); }
+  .badge-hots { background: var(--hots-bg); color: var(--hots-text); border: 1.5px solid var(--hots-border); }
+
+  .soal-body { padding: 20px; }
+  .soal-text {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+    font-weight: 400;
+    white-space: pre-line;
+  }
+
+  /* Options */
+  .options { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+  .option {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    cursor: pointer;
+    transition: all 0.15s;
+    font-size: 14px;
+    line-height: 1.5;
+    background: var(--bg);
+  }
+  .option:hover { border-color: var(--blue); background: var(--blue-light); }
+  .option.correct { border-color: var(--lots-border); background: var(--lots-bg); }
+  .option.correct .opt-letter { background: var(--lots-border); color: white; }
+  .opt-letter {
+    font-family: 'Fira Code', monospace;
+    font-weight: 700;
+    font-size: 12px;
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    background: var(--blue-light);
+    color: var(--blue);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+    transition: all 0.15s;
+  }
+  .opt-text { flex: 1; }
+
+  /* Reveal */
+  .reveal-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .btn-reveal {
+    background: var(--navy);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Source Sans 3', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.15s;
+  }
+  .btn-reveal:hover { background: var(--blue); }
+  .kunci-inline {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    background: var(--kunci-bg);
+    border: 1.5px solid var(--kunci-border);
+    border-radius: 8px;
+    font-size: 13px;
+  }
+  .kunci-label { color: var(--kunci-border); font-weight: 700; font-family: 'Fira Code', monospace; }
+  .kunci-value { color: var(--navy); font-weight: 700; font-size: 14px; }
+
+  /* Pembahasan */
+  .pembahasan-box {
+    display: none;
+    margin-top: 14px;
+    padding: 14px 16px;
+    background: #FAFBFC;
+    border-left: 4px solid var(--gold);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: var(--text);
+  }
+  .pembahasan-box.open { display: block; }
+  .pembahasan-title {
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    font-family: 'Fira Code', monospace;
+    margin-bottom: 6px;
+  }
+
+  /* BS items */
+  .bs-item {
+    padding: 14px 16px;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    margin-bottom: 10px;
+    background: var(--bg);
+  }
+  .bs-pernyataan { font-size: 15px; margin-bottom: 12px; line-height: 1.6; }
+  .bs-controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .bs-btn {
+    padding: 7px 20px;
+    border-radius: 8px;
+    border: 2px solid;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Source Sans 3', sans-serif;
+    transition: all 0.15s;
+  }
+  .bs-btn-benar { border-color: var(--lots-border); color: var(--lots-text); background: var(--lots-bg); }
+  .bs-btn-benar:hover, .bs-btn-benar.selected { background: var(--lots-border); color: white; }
+  .bs-btn-salah { border-color: var(--hots-border); color: var(--hots-text); background: var(--hots-bg); }
+  .bs-btn-salah:hover, .bs-btn-salah.selected { background: var(--hots-border); color: white; }
+  .bs-result { display: none; font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 6px; }
+  .bs-result.show { display: inline-block; }
+  .bs-result.benar { background: var(--lots-bg); color: var(--lots-text); border: 1px solid var(--lots-border); }
+  .bs-result.salah { background: var(--hots-bg); color: var(--hots-text); border: 1px solid var(--hots-border); }
+
+  /* Esai */
+  .esai-soal { font-size: 15px; line-height: 1.75; margin-bottom: 16px; }
+  .esai-rubrik {
+    background: #FAFBFC;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 14px;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .esai-rubrik-title { font-weight: 700; color: var(--navy); margin-bottom: 8px; font-family: 'Fira Code', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .kunci-esai { white-space: pre-line; line-height: 1.75; }
+
+  /* KUNCI PAGE */
+  .kunci-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-bottom: 28px; }
+  .kunci-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .kunci-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 900;
+    color: var(--navy);
+    width: 32px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+  .kunci-ans {
+    font-family: 'Fira Code', monospace;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--blue);
+    width: 32px;
+    flex-shrink: 0;
+  }
+  .kunci-type { font-size: 11px; color: var(--text-muted); }
+
+  /* REKAP PAGE */
+  .rekap-section { margin-bottom: 36px; }
+  .rekap-title { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--navy); margin-bottom: 16px; font-weight: 700; }
+  .rekap-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; }
+  .rekap-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    text-align: center;
+  }
+  .rekap-number { font-family: 'Playfair Display', serif; font-size: 36px; font-weight: 900; color: var(--navy); line-height: 1; }
+  .rekap-label { font-size: 13px; color: var(--text-muted); margin-top: 6px; }
+  .rekap-badge { font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px; margin-top: 8px; display: inline-block; font-family: 'Fira Code', monospace; }
+
+  /* PRINT */
+  @media print {
+    .site-header, .nav-tabs, .legend-bar, .btn-reveal, .bs-btn, .reveal-row { display: none !important; }
+    .pembahasan-box { display: block !important; }
+    .section-panel { display: block !important; }
+    body { background: white; font-size: 12px; }
+    .soal-card { box-shadow: none; border: 1px solid #ccc; break-inside: avoid; margin-bottom: 12px; }
+    .main { padding: 0; }
+  }
+
+  @media (max-width: 640px) {
+    .header-inner { padding: 12px 16px; }
+    .main { padding: 20px 14px 60px; }
+    .soal-header { grid-template-columns: 40px 1fr; }
+    .level-badge { display: none; }
+    .hero { padding: 40px 16px 36px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-brand">
+      <span class="header-badge">KURIKULUM MERDEKA</span>
+      <div>
+        <div class="header-title">Bank Soal Bahasa Indonesia</div>
+        <div class="header-sub">Kelas VII / Fase D · Semester 2 · Surat Pribadi &amp; Surat Resmi</div>
+      </div>
+    </div>
+    <div class="header-watermark">
+      <strong>© Siti Sundari</strong>
+      Kepala SMPN 2 Ganeas
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">DEEP LEARNING · PERMENDIKDASMEN 2025</div>
+  <h1>Bank Soal <em>Surat Pribadi</em><br>&amp; Surat Resmi</h1>
+  <p class="hero-desc">45 butir soal berkualitas tinggi berbasis Capaian Pembelajaran dan Tujuan Pembelajaran Kurikulum Merdeka, dilengkapi pembahasan detail dan rubrik penilaian.</p>
+  <div class="info-strip">
+    <div class="info-chip"><span class="label">Mata Pelajaran</span><strong>Bahasa Indonesia</strong></div>
+    <div class="info-chip"><span class="label">Kelas / Fase</span><strong>VII / Fase D</strong></div>
+    <div class="info-chip"><span class="label">Semester</span><strong>2 (Dua)</strong></div>
+    <div class="info-chip"><span class="label">Total Soal</span><strong>45 Butir</strong></div>
+    <div class="info-chip"><span class="label">Penyusun</span><strong>Siti Sundari</strong></div>
+  </div>
+</section>
+
+<!-- LEGEND -->
+<div class="legend-bar">
+  <div class="legend-inner">
+    <span class="legend-title">Legenda</span>
+    <div class="legend-items">
+      <div class="legend-item"><div class="legend-dot" style="background:#4CAF50"></div><span style="color:#1B5E20">LOTS — C1 &amp; C2 (Mudah)</span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:#FFC107"></div><span style="color:#E65100">MOTS — C3 &amp; C4 (Sedang)</span></div>
+      <div class="legend-item"><div class="legend-dot" style="background:#FF5722"></div><span style="color:#BF360C">HOTS — C5 &amp; C6 (Sulit)</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav-tabs">
+  <div class="nav-inner">
+    <button class="nav-tab active" onclick="showSection('pg')">
+      Pilihan Ganda <span class="tab-count">30</span>
+    </button>
+    <button class="nav-tab" onclick="showSection('pgk')">
+      PG Kompleks <span class="tab-count">5</span>
+    </button>
+    <button class="nav-tab" onclick="showSection('bs')">
+      Benar – Salah <span class="tab-count">5</span>
+    </button>
+    <button class="nav-tab" onclick="showSection('esai')">
+      Esai <span class="tab-count">5</span>
+    </button>
+    <button class="nav-tab" onclick="showSection('kunci')">
+      Kunci Jawaban
+    </button>
+    <button class="nav-tab" onclick="showSection('rekap')">
+      Rekapitulasi
+    </button>
+  </div>
+</nav>
+
+<main class="main">
+
+<!-- ══════════════════════════════════════════
+     SECTION A: PILIHAN GANDA
+══════════════════════════════════════════ -->
+<div id="panel-pg" class="section-panel active">
+  <div class="section-header">
+    <div class="section-title-group">
+      <div class="section-tag">Bagian A</div>
+      <h2 class="section-title">Pilihan Ganda</h2>
+      <div class="section-desc">Pilihlah satu jawaban yang paling tepat dari pilihan A, B, C, atau D!</div>
+    </div>
+    <div class="section-stats">
+      <span class="stat-pill">30 Soal</span>
+      <span class="stat-pill" style="background:var(--lots-text)">LOTS: 1–10</span>
+      <span class="stat-pill" style="background:var(--mots-text)">MOTS: 11–20</span>
+      <span class="stat-pill" style="background:var(--hots-text)">HOTS: 21–30</span>
+    </div>
+  </div>
+  <div id="pg-container"></div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION B: PG KOMPLEKS
+══════════════════════════════════════════ -->
+<div id="panel-pgk" class="section-panel">
+  <div class="section-header">
+    <div class="section-title-group">
+      <div class="section-tag">Bagian B</div>
+      <h2 class="section-title">Pilihan Ganda Kompleks</h2>
+      <div class="section-desc">Pilih SEMUA jawaban yang benar! Satu soal dapat memiliki lebih dari satu jawaban.</div>
+    </div>
+    <div class="section-stats">
+      <span class="stat-pill">5 Soal</span>
+    </div>
+  </div>
+  <div id="pgk-container"></div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION C: BENAR SALAH
+══════════════════════════════════════════ -->
+<div id="panel-bs" class="section-panel">
+  <div class="section-header">
+    <div class="section-title-group">
+      <div class="section-tag">Bagian C</div>
+      <h2 class="section-title">Benar – Salah</h2>
+      <div class="section-desc">Tentukan apakah setiap pernyataan berikut BENAR atau SALAH!</div>
+    </div>
+    <div class="section-stats">
+      <span class="stat-pill">5 Pernyataan</span>
+    </div>
+  </div>
+  <div id="bs-container"></div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION D: ESAI
+══════════════════════════════════════════ -->
+<div id="panel-esai" class="section-panel">
+  <div class="section-header">
+    <div class="section-title-group">
+      <div class="section-tag">Bagian D</div>
+      <h2 class="section-title">Esai</h2>
+      <div class="section-desc">Jawablah pertanyaan berikut dengan lengkap dan jelas sesuai perintah soal!</div>
+    </div>
+    <div class="section-stats">
+      <span class="stat-pill">5 Soal</span>
+    </div>
+  </div>
+  <div id="esai-container"></div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     KUNCI JAWABAN
+══════════════════════════════════════════ -->
+<div id="panel-kunci" class="section-panel">
+  <div class="section-header">
+    <div class="section-title-group">
+      <div class="section-tag">Referensi Guru</div>
+      <h2 class="section-title">Kunci Jawaban</h2>
+    </div>
+  </div>
+
+  <h3 style="font-family:'Playfair Display',serif;color:var(--navy);margin-bottom:14px;font-size:17px;">A. Pilihan Ganda (Soal 1–30)</h3>
+  <div class="kunci-grid">
+    <div class="kunci-card"><span class="kunci-num">1</span><span class="kunci-ans">C</span><span class="kunci-type">LOTS · C1</span></div>
+    <div class="kunci-card"><span class="kunci-num">2</span><span class="kunci-ans">C</span><span class="kunci-type">LOTS · C1</span></div>
+    <div class="kunci-card"><span class="kunci-num">3</span><span class="kunci-ans">B</span><span class="kunci-type">LOTS · C1</span></div>
+    <div class="kunci-card"><span class="kunci-num">4</span><span class="kunci-ans">B</span><span class="kunci-type">LOTS · C2</span></div>
+    <div class="kunci-card"><span class="kunci-num">5</span><span class="kunci-ans">B</span><span class="kunci-type">LOTS · C2</span></div>
+    <div class="kunci-card"><span class="kunci-num">6</span><span class="kunci-ans">A</span><span class="kunci-type">LOTS · C2</span></div>
+    <div class="kunci-card"><span class="kunci-num">7</span><span class="kunci-ans">B</span><span class="kunci-type">LOTS · C1</span></div>
+    <div class="kunci-card"><span class="kunci-num">8</span><span class="kunci-ans">C</span><span class="kunci-type">LOTS · C2</span></div>
+    <div class="kunci-card"><span class="kunci-num">9</span><span class="kunci-ans">C</span><span class="kunci-type">LOTS · C2</span></div>
+    <div class="kunci-card"><span class="kunci-num">10</span><span class="kunci-ans">B</span><span class="kunci-type">LOTS · C1</span></div>
+    <div class="kunci-card"><span class="kunci-num">11</span><span class="kunci-ans">B</span><span class="kunci-type">MOTS · C3</span></div>
+    <div class="kunci-card"><span class="kunci-num">12</span><span class="kunci-ans">C</span><span class="kunci-type">MOTS · C3</span></div>
+    <div class="kunci-card"><span class="kunci-num">13</span><span class="kunci-ans">B</span><span class="kunci-type">MOTS · C3</span></div>
+    <div class="kunci-card"><span class="kunci-num">14</span><span class="kunci-ans">D</span><span class="kunci-type">MOTS · C4</span></div>
+    <div class="kunci-card"><span class="kunci-num">15</span><span class="kunci-ans">B</span><span class="kunci-type">MOTS · C3</span></div>
+    <div class="kunci-card"><span class="kunci-num">16</span><span class="kunci-ans">B</span><span class="kunci-type">MOTS · C4</span></div>
+    <div class="kunci-card"><span class="kunci-num">17</span><span class="kunci-ans">B</span><span class="kunci-type">MOTS · C3</span></div>
+    <div class="kunci-card"><span class="kunci-num">18</span><span class="kunci-ans">B</span><span class="kunci-type">MOTS · C4</span></div>
+    <div class="kunci-card"><span class="kunci-num">19</span><span class="kunci-ans">B</span><span class="kunci-type">MOTS · C3</span></div>
+    <div class="kunci-card"><span class="kunci-num">20</span><span class="kunci-ans">C</span><span class="kunci-type">MOTS · C4</span></div>
+    <div class="kunci-card"><span class="kunci-num">21</span><span class="kunci-ans">C</span><span class="kunci-type">HOTS · C5</span></div>
+    <div class="kunci-card"><span class="kunci-num">22</span><span class="kunci-ans">B</span><span class="kunci-type">HOTS · C5</span></div>
+    <div class="kunci-card"><span class="kunci-num">23</span><span class="kunci-ans">A</span><span class="kunci-type">HOTS · C6</span></div>
+    <div class="kunci-card"><span class="kunci-num">24</span><span class="kunci-ans">C</span><span class="kunci-type">HOTS · C5</span></div>
+    <div class="kunci-card"><span class="kunci-num">25</span><span class="kunci-ans">B</span><span class="kunci-type">HOTS · C6</span></div>
+    <div class="kunci-card"><span class="kunci-num">26</span><span class="kunci-ans">B</span><span class="kunci-type">HOTS · C4</span></div>
+    <div class="kunci-card"><span class="kunci-num">27</span><span class="kunci-ans">B</span><span class="kunci-type">HOTS · C5</span></div>
+    <div class="kunci-card"><span class="kunci-num">28</span><span class="kunci-ans">B</span><span class="kunci-type">HOTS · C6</span></div>
+    <div class="kunci-card"><span class="kunci-num">29</span><span class="kunci-ans">B</span><span class="kunci-type">HOTS · C5</span></div>
+    <div class="kunci-card"><span class="kunci-num">30</span><span class="kunci-ans">B</span><span class="kunci-type">HOTS · C6</span></div>
+  </div>
+
+  <h3 style="font-family:'Playfair Display',serif;color:var(--navy);margin-bottom:14px;margin-top:28px;font-size:17px;">B. PG Kompleks (Soal 31–35)</h3>
+  <div class="kunci-grid">
+    <div class="kunci-card"><span class="kunci-num">31</span><span class="kunci-ans" style="font-size:13px;width:auto">1,3,5</span><span class="kunci-type">MOTS · C4</span></div>
+    <div class="kunci-card"><span class="kunci-num">32</span><span class="kunci-ans" style="font-size:13px;width:auto">C</span><span class="kunci-type">HOTS · C5</span></div>
+    <div class="kunci-card"><span class="kunci-num">33</span><span class="kunci-ans" style="font-size:13px;width:auto">1,3,5</span><span class="kunci-type">MOTS · C3</span></div>
+    <div class="kunci-card"><span class="kunci-num">34</span><span class="kunci-ans" style="font-size:13px;width:auto">1,3,4,5</span><span class="kunci-type">HOTS · C6</span></div>
+    <div class="kunci-card"><span class="kunci-num">35</span><span class="kunci-ans" style="font-size:13px;width:auto">1,3,4</span><span class="kunci-type">HOTS · C5</span></div>
+  </div>
+
+  <h3 style="font-family:'Playfair Display',serif;color:var(--navy);margin-bottom:14px;margin-top:28px;font-size:17px;">C. Benar – Salah (Soal 36)</h3>
+  <div class="kunci-grid">
+    <div class="kunci-card"><span class="kunci-num">36a</span><span class="kunci-ans" style="color:var(--lots-text);font-size:13px;width:auto">BENAR</span></div>
+    <div class="kunci-card"><span class="kunci-num">36b</span><span class="kunci-ans" style="color:var(--hots-text);font-size:13px;width:auto">SALAH</span></div>
+    <div class="kunci-card"><span class="kunci-num">36c</span><span class="kunci-ans" style="color:var(--lots-text);font-size:13px;width:auto">BENAR</span></div>
+    <div class="kunci-card"><span class="kunci-num">36d</span><span class="kunci-ans" style="color:var(--hots-text);font-size:13px;width:auto">SALAH</span></div>
+    <div class="kunci-card"><span class="kunci-num">36e</span><span class="kunci-ans" style="color:var(--lots-text);font-size:13px;width:auto">BENAR</span></div>
+  </div>
+
+  <div style="margin-top:28px;padding:20px;background:var(--gold-light);border:1px solid var(--gold);border-radius:var(--radius);font-size:13px;color:var(--navy);">
+    <strong style="display:block;margin-bottom:6px;font-family:'Fira Code',monospace;letter-spacing:0.05em;">CATATAN KEPALA SEKOLAH</strong>
+    Soal Esai (No. 41–45) dinilai menggunakan rubrik penilaian yang tersedia di tab Esai. Penilaian holistik mempertimbangkan kelengkapan, ketepatan bahasa, kesesuaian isi, dan kreativitas. © Siti Sundari – Kepala SMPN 2 Ganeas
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     REKAPITULASI
+══════════════════════════════════════════ -->
+<div id="panel-rekap" class="section-panel">
+  <div class="section-header">
+    <div class="section-title-group">
+      <div class="section-tag">Analisis Soal</div>
+      <h2 class="section-title">Rekapitulasi Bank Soal</h2>
+    </div>
+  </div>
+
+  <div class="rekap-section">
+    <h3 class="rekap-title">Distribusi Bentuk Soal</h3>
+    <div class="rekap-cards">
+      <div class="rekap-card"><div class="rekap-number" style="color:var(--blue)">30</div><div class="rekap-label">Pilihan Ganda</div><span class="rekap-badge badge-lots">Soal 1–30</span></div>
+      <div class="rekap-card"><div class="rekap-number" style="color:var(--mots-text)">5</div><div class="rekap-label">PG Kompleks</div><span class="rekap-badge badge-mots">Soal 31–35</span></div>
+      <div class="rekap-card"><div class="rekap-number" style="color:var(--lots-text)">5</div><div class="rekap-label">Benar – Salah</div><span class="rekap-badge badge-lots">Soal 36</span></div>
+      <div class="rekap-card"><div class="rekap-number" style="color:var(--hots-text)">5</div><div class="rekap-label">Esai</div><span class="rekap-badge badge-hots">Soal 41–45</span></div>
+      <div class="rekap-card" style="background:var(--navy);border-color:var(--navy)"><div class="rekap-number" style="color:var(--gold)">45</div><div class="rekap-label" style="color:rgba(255,255,255,0.7)">Total Soal</div></div>
+    </div>
+  </div>
+
+  <div class="rekap-section">
+    <h3 class="rekap-title">Distribusi Level Kognitif</h3>
+    <div class="rekap-cards">
+      <div class="rekap-card" style="border-color:var(--lots-border)">
+        <div class="rekap-number" style="color:var(--lots-text)">15</div>
+        <div class="rekap-label">LOTS (C1–C2)</div>
+        <span class="rekap-badge badge-lots">Mengingat &amp; Memahami</span>
+      </div>
+      <div class="rekap-card" style="border-color:var(--mots-border)">
+        <div class="rekap-number" style="color:var(--mots-text)">14</div>
+        <div class="rekap-label">MOTS (C3–C4)</div>
+        <span class="rekap-badge badge-mots">Menerapkan &amp; Menganalisis</span>
+      </div>
+      <div class="rekap-card" style="border-color:var(--hots-border)">
+        <div class="rekap-number" style="color:var(--hots-text)">16</div>
+        <div class="rekap-label">HOTS (C5–C6)</div>
+        <span class="rekap-badge badge-hots">Mengevaluasi &amp; Mencipta</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="rekap-section">
+    <h3 class="rekap-title">Distribusi Tingkat Kesulitan</h3>
+    <div class="rekap-cards">
+      <div class="rekap-card"><div class="rekap-number">10</div><div class="rekap-label">Mudah</div><span class="rekap-badge badge-lots">PG 1–10</span></div>
+      <div class="rekap-card"><div class="rekap-number">20</div><div class="rekap-label">Sedang</div><span class="rekap-badge badge-mots">MOTS-based</span></div>
+      <div class="rekap-card"><div class="rekap-number">15</div><div class="rekap-label">Sulit</div><span class="rekap-badge badge-hots">HOTS-based</span></div>
+    </div>
+  </div>
+
+  <div style="padding:24px;background:var(--navy);border-radius:var(--radius-lg);color:white;text-align:center;margin-top:24px;">
+    <div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:900;margin-bottom:8px;">© Siti Sundari</div>
+    <div style="font-size:14px;color:rgba(255,255,255,0.7);margin-bottom:4px;">Kepala SMPN 2 Ganeas | Kurikulum Merdeka – Deep Learning</div>
+    <div style="font-size:13px;color:rgba(255,255,255,0.5)">Permendikdasmen 2025 · Bahasa Indonesia Kelas VII · Surat Pribadi &amp; Surat Resmi</div>
+  </div>
+</div>
+
+</main>
+
+<script>
+const soalPG = [
+  {no:1,level:"LOTS",bloom:"C1 – Mengingat",kesulitan:"Mudah",indikator:"Siswa dapat menyebutkan pengertian surat pribadi.",soal:"Surat yang ditulis oleh seseorang kepada orang lain atas nama diri sendiri, bukan mewakili lembaga atau organisasi, disebut ...",options:["Surat resmi","Surat dinas","Surat pribadi","Surat niaga"],kunci:"C",pembahasan:"Surat pribadi adalah surat yang ditulis seseorang kepada orang lain (keluarga, sahabat, kenalan) atas nama pribadi, bukan mewakili instansi atau lembaga. Berbeda dengan surat resmi/dinas yang ditulis atas nama institusi."},
+  {no:2,level:"LOTS",bloom:"C1 – Mengingat",kesulitan:"Mudah",indikator:"Siswa dapat menyebutkan ciri-ciri surat resmi.",soal:"Salah satu ciri khas surat resmi yang membedakannya dari surat pribadi adalah ...",options:["Menggunakan bahasa santai dan akrab","Tidak perlu mencantumkan tanggal","Menggunakan kepala surat (kop surat)","Boleh tidak menggunakan salam pembuka"],kunci:"C",pembahasan:"Kop surat (kepala surat) adalah ciri khas surat resmi yang memuat nama instansi/lembaga, alamat, logo, dan informasi kontak. Surat pribadi tidak menggunakan kop surat karena ditulis atas nama perorangan."},
+  {no:3,level:"LOTS",bloom:"C1 – Mengingat",kesulitan:"Mudah",indikator:"Siswa dapat mengidentifikasi bagian-bagian surat pribadi.",soal:"Bagian surat yang berisi nama orang yang dituju beserta alamatnya disebut ...",options:["Salam pembuka","Alamat surat","Kepala surat","Penutup surat"],kunci:"B",pembahasan:"Alamat surat adalah bagian yang memuat nama dan alamat lengkap penerima surat. Pada surat pribadi, alamat surat biasanya ditulis di bagian kiri atas atau di amplop surat."},
+  {no:4,level:"LOTS",bloom:"C2 – Memahami",kesulitan:"Mudah",indikator:"Siswa dapat menjelaskan fungsi nomor surat pada surat resmi.",soal:"Nomor surat pada surat resmi berfungsi untuk ...",options:["Menghias penampilan surat agar lebih menarik","Mempermudah pengarsipan dan pencatatan surat","Menunjukkan lamanya surat dibuat","Menggantikan tanggal pembuatan surat"],kunci:"B",pembahasan:"Nomor surat pada surat resmi berfungsi untuk mempermudah pengarsipan, pencatatan, dan pelacakan surat. Nomor surat biasanya terdiri atas nomor urut, kode surat, dan tahun pembuatan."},
+  {no:5,level:"LOTS",bloom:"C2 – Memahami",kesulitan:"Mudah",indikator:"Siswa dapat menjelaskan penggunaan bahasa dalam surat pribadi.",soal:"Bahasa yang umumnya digunakan dalam surat pribadi adalah ...",options:["Bahasa formal dan baku sesuai EYD","Bahasa santai, akrab, dan sesuai hubungan penulis dengan penerima","Bahasa ilmiah dengan istilah teknis","Bahasa asing agar terlihat profesional"],kunci:"B",pembahasan:"Surat pribadi menggunakan bahasa yang disesuaikan dengan hubungan antara penulis dan penerima. Jika ditujukan kepada teman, bahasanya santai dan akrab. Jika kepada orang yang lebih tua atau dihormati, menggunakan bahasa yang lebih sopan namun tetap personal."},
+  {no:6,level:"LOTS",bloom:"C2 – Memahami",kesulitan:"Mudah",indikator:"Siswa dapat mengidentifikasi bagian isi surat resmi.",soal:"Bagian yang TIDAK terdapat dalam surat pribadi adalah: 1) Kop surat  2) Nomor surat  3) Lampiran  4) Perihal  5) Tanggal",options:["1, 2, 3, dan 4","2, 3, dan 5","1, 3, dan 5","2, 4, dan 5"],kunci:"A",pembahasan:"Kop surat, nomor surat, lampiran, dan perihal adalah bagian khas surat resmi yang tidak ditemukan dalam surat pribadi. Surat pribadi umumnya hanya terdiri atas: tempat & tanggal, salam pembuka, isi, salam penutup, dan tanda tangan."},
+  {no:7,level:"LOTS",bloom:"C1 – Mengingat",kesulitan:"Mudah",indikator:"Siswa dapat menyebutkan contoh surat resmi.",soal:"Berikut ini yang termasuk contoh surat resmi adalah ...",options:["Surat kepada sahabat di kota lain","Surat permohonan izin kepada kepala sekolah","Surat ucapan ulang tahun kepada kakak","Surat curhat kepada ibu"],kunci:"B",pembahasan:"Surat permohonan izin kepada kepala sekolah adalah surat resmi karena ditulis dalam konteks formal, ditujukan kepada pejabat sekolah, dan menggunakan format resmi. Surat-surat lainnya (kepada sahabat, kakak, ibu) adalah surat pribadi."},
+  {no:8,level:"LOTS",bloom:"C2 – Memahami",kesulitan:"Mudah",indikator:"Siswa dapat menjelaskan letak tanggal dalam surat.",soal:"Dalam surat resmi, tanggal surat ditulis ...",options:["Di bawah tanda tangan pengirim","Di bagian tengah surat setelah perihal","Di sebelah kanan atas sejajar dengan nomor surat atau di bawah kop surat","Di bagian bawah surat sebelum lampiran"],kunci:"C",pembahasan:"Tanggal surat resmi ditulis di bagian kanan atas (jika tidak ada kop surat) atau di bawah kop surat. Penulisan tanggal lengkap meliputi: tanggal, bulan (ditulis dengan huruf), dan tahun. Contoh: Bandung, 15 Januari 2025."},
+  {no:9,level:"LOTS",bloom:"C2 – Memahami",kesulitan:"Mudah",indikator:"Siswa dapat menjelaskan perbedaan tujuan surat pribadi dan surat resmi.",soal:"Tujuan utama penulisan surat resmi berbeda dengan surat pribadi. Surat resmi ditulis dengan tujuan ...",options:["Mengungkapkan perasaan dan emosi penulis","Menjalin hubungan persahabatan antar individu","Menyampaikan informasi, permohonan, atau pemberitahuan dalam konteks formal/kedinasan","Berbagi cerita pengalaman sehari-hari"],kunci:"C",pembahasan:"Surat resmi bertujuan menyampaikan informasi, permohonan, undangan, atau pemberitahuan dalam konteks resmi/kedinasan. Surat pribadi lebih bertujuan menjalin hubungan personal dan berbagi pengalaman atau perasaan."},
+  {no:10,level:"LOTS",bloom:"C1 – Mengingat",kesulitan:"Mudah",indikator:"Siswa dapat menyebutkan salam pembuka yang tepat dalam surat resmi.",soal:"Salam pembuka yang tepat digunakan dalam surat resmi adalah ...",options:["\"Hai, apa kabar?\"","\"Dengan hormat,\"","\"Salam rindu dariku,\"","\"Halo sobat!\""],kunci:"B",pembahasan:"\"Dengan hormat,\" adalah salam pembuka baku yang paling umum digunakan dalam surat resmi. Salam pembuka resmi lainnya adalah \"Assalamu'alaikum Wr. Wb.\" Salam seperti \"Hai\", \"Halo\", atau \"Salam rindu\" hanya cocok untuk surat pribadi."},
+
+  {no:11,level:"MOTS",bloom:"C3 – Menerapkan",kesulitan:"Sedang",indikator:"Siswa dapat menerapkan format penulisan surat resmi yang benar.",soal:"Budi ingin menulis surat izin kepada kepala sekolah karena akan menghadiri acara pernikahan kakaknya. Urutan bagian surat resmi yang benar adalah ...",options:["Kop surat – Salam pembuka – Tanggal – Nomor – Perihal – Isi – Penutup – Tanda tangan","Kop surat – Nomor – Tanggal – Perihal – Lampiran – Alamat tujuan – Salam pembuka – Isi – Penutup – Tanda tangan","Tanggal – Kop surat – Nomor – Perihal – Salam pembuka – Isi – Tanda tangan","Nomor – Perihal – Kop surat – Tanggal – Isi – Penutup – Tanda tangan"],kunci:"B",pembahasan:"Urutan bagian surat resmi yang baku: (1) Kop surat, (2) Nomor, (3) Tanggal, (4) Lampiran, (5) Perihal, (6) Alamat tujuan, (7) Salam pembuka, (8) Isi surat, (9) Salam penutup, (10) Tanda tangan dan nama terang."},
+  {no:12,level:"MOTS",bloom:"C3 – Menerapkan",kesulitan:"Sedang",indikator:"Siswa dapat menulis salam penutup yang tepat sesuai jenis surat.",soal:"Rini menulis surat kepada sahabatnya, Dea, yang tinggal di Surabaya. Salam penutup yang paling tepat adalah ...",options:["\"Hormat kami,\"","\"Demikian surat ini kami sampaikan, atas perhatiannya kami ucapkan terima kasih.\"","\"Salam kangen dan rindu selalu, semoga kita segera bisa bertemu!\"","\"Atas perhatian Bapak/Ibu, kami mengucapkan terima kasih.\""],kunci:"C",pembahasan:"Surat kepada sahabat adalah surat pribadi, sehingga salam penutupnya boleh akrab dan personal. Pilihan A, B, dan D adalah salam penutup untuk surat resmi."},
+  {no:13,level:"MOTS",bloom:"C3 – Menerapkan",kesulitan:"Sedang",indikator:"Siswa dapat menerapkan penulisan perihal surat resmi yang tepat.",soal:"Ahmad menulis surat resmi kepada kepala sekolah untuk memohon izin mengikuti lomba debat tingkat kota. Penulisan perihal yang paling tepat adalah ...",options:["\"Hal: Saya mau izin tidak masuk karena ada lomba debat\"","\"Hal: Permohonan Izin Mengikuti Lomba Debat Tingkat Kota\"","\"Hal: lomba debat kota tanggal 20 Januari\"","\"Hal: Mohon izin ya Pak/Bu\""],kunci:"B",pembahasan:"Penulisan perihal surat resmi harus singkat, jelas, menggunakan huruf kapital di setiap awal kata, dan tidak menggunakan bahasa sehari-hari. Pilihan B memenuhi semua kriteria tersebut."},
+  {no:14,level:"MOTS",bloom:"C4 – Menganalisis",kesulitan:"Sedang",indikator:"Siswa dapat menganalisis kesalahan dalam penulisan surat resmi.",soal:"Kutipan surat: \"Hai Pak! Saya mau minta izin gak masuk besok karena ada acara keluarga. Terima kasih ya Pak!\"\n\nKesalahan yang terdapat dalam surat di atas adalah ...",options:["Penulisan nama kepala sekolah yang tidak lengkap","Penggunaan bahasa tidak resmi dalam surat yang seharusnya resmi","Tidak mencantumkan tanggal pengiriman surat","B dan C benar"],kunci:"D",pembahasan:"Surat tersebut memiliki dua kesalahan: (1) Menggunakan bahasa tidak resmi (\"Hai Pak!\", \"gak masuk\", \"Terima kasih ya Pak!\"), dan (2) Tidak mencantumkan tanggal surat yang merupakan komponen wajib surat resmi."},
+  {no:15,level:"MOTS",bloom:"C3 – Menerapkan",kesulitan:"Sedang",indikator:"Siswa dapat menerapkan penulisan alamat surat yang benar.",soal:"Penulisan alamat tujuan surat resmi yang benar adalah ...",options:["\"Kepada Yth. Bapak Kepala Sekolah\"","\"Yth.\nBapak Drs. Suryo Wibowo, M.Pd.\nKepala SMP Negeri 5 Bandung\ndi Bandung\"","\"Untuk: Kepala SMP N 5 Bandung\"","\"Kepada yang terhormat Pak Kepsek\""],kunci:"B",pembahasan:"Penulisan alamat surat resmi yang benar menggunakan \"Yth.\" diikuti nama lengkap beserta gelar, jabatan, nama instansi, dan kota. Tidak perlu kata \"Kepada\" sebelum \"Yth.\""},
+  {no:16,level:"MOTS",bloom:"C4 – Menganalisis",kesulitan:"Sedang",indikator:"Siswa dapat membedakan isi surat pribadi dan surat resmi.",soal:"Sinta menerima dua surat sekaligus: undangan ulang tahun dari teman (bahasa gaul) dan undangan rapat komite dari kepala sekolah (bahasa formal). Perbedaan mendasar kedua surat tersebut adalah ...",options:["Surat pertama lebih panjang dari surat kedua","Surat pertama adalah surat pribadi, surat kedua adalah surat resmi; keduanya berbeda dalam format, bahasa, dan tujuan penulisan","Surat kedua tidak perlu menggunakan salam pembuka","Keduanya sama karena sama-sama undangan"],kunci:"B",pembahasan:"Meski keduanya berisi undangan, perbedaannya sangat mendasar: Undangan ulang tahun dari teman = surat pribadi (bahasa santai, format bebas, tujuan personal). Undangan rapat komite = surat resmi (bahasa baku, format resmi dengan kop surat, nomor, perihal, tujuan kedinasan)."},
+  {no:17,level:"MOTS",bloom:"C3 – Menerapkan",kesulitan:"Sedang",indikator:"Siswa dapat menerapkan struktur paragraf isi surat pribadi.",soal:"Dito menulis surat kepada pamannya di Jakarta untuk meminta izin menginap selama liburan sekolah. Kalimat pembuka yang paling tepat adalah ...",options:["\"Dengan hormat, bersama surat ini kami beritahukan bahwa...\"","\"Paman yang baik, saya menulis surat ini dengan penuh harap semoga Paman dan keluarga selalu dalam keadaan sehat...\"","\"Nomor: 001/VII/2025 Perihal: Permohonan Izin Menginap\"","\"Atas perhatian Paman, saya ucapkan terima kasih.\""],kunci:"B",pembahasan:"Kalimat pembuka surat pribadi kepada paman harus mencerminkan kedekatan personal dan sopan santun kepada orang yang lebih tua. Pilihan B menggunakan sapaan akrab namun sopan dan menanyakan kabar sebagai pembuka yang lazim."},
+  {no:18,level:"MOTS",bloom:"C4 – Menganalisis",kesulitan:"Sedang",indikator:"Siswa dapat menganalisis keefektifan kalimat dalam surat.",soal:"Kalimat surat resmi: \"Bersama surat ini kami dengan rendah hati dan penuh hormat memberitahukan kepada Bapak/Ibu yang terhormat bahwa akan diadakan kegiatan pentas seni.\"\n\nKalimat tersebut sebaiknya diubah menjadi ...",options:["\"Kita kasih tahu ya kalau ada pentas seni.\"","\"Bersama surat ini kami memberitahukan bahwa akan diadakan kegiatan pentas seni.\"","\"Dengan surat ini, kami mau memberitahu tentang pentas seni yang akan diadakan oleh kita semua.\"","\"Kepada yang terhormat, pentas seni akan ada.\""],kunci:"B",pembahasan:"Kalimat aslinya terlalu panjang dan menggunakan kata-kata berlebihan. Kalimat yang efektif dalam surat resmi harus singkat, jelas, dan langsung pada pokok informasi. Pilihan B adalah perbaikan yang tepat."},
+  {no:19,level:"MOTS",bloom:"C3 – Menerapkan",kesulitan:"Sedang",indikator:"Siswa dapat menerapkan penulisan tanggal surat yang benar.",soal:"Penulisan tanggal surat resmi yang benar adalah ...",options:["\"Bandung, 15-01-2025\"","\"Bandung, 15 Januari 2025\"","\"Bandung, tgl 15 Jan 2025\"","\"15/1/25, Bandung\""],kunci:"B",pembahasan:"Penulisan tanggal surat resmi yang benar: nama kota diikuti koma, kemudian tanggal (angka), nama bulan (ditulis lengkap dengan huruf), dan tahun (empat digit). Format \"Bandung, 15 Januari 2025\" adalah yang paling baku."},
+  {no:20,level:"MOTS",bloom:"C4 – Menganalisis",kesulitan:"Sedang",indikator:"Siswa dapat menganalisis konteks penggunaan surat.",soal:"Maya perlu menghubungi kepala desa untuk melaporkan kerusakan jalan di kampungnya. Media komunikasi yang paling tepat digunakan dalam konteks formal ini adalah ...",options:["Mengirim pesan WhatsApp dengan bahasa santai","Menelepon langsung kepala desa","Menulis surat resmi yang ditandatangani dan diserahkan ke kantor desa","Memposting keluhan di media sosial"],kunci:"C",pembahasan:"Dalam konteks formal seperti pelaporan kepada pejabat pemerintah, surat resmi adalah media yang paling tepat karena: (1) dapat dijadikan bukti tertulis, (2) memiliki kekuatan hukum, (3) menunjukkan keseriusan pelaporan, dan (4) dapat diarsipkan untuk tindak lanjut."},
+
+  {no:21,level:"HOTS",bloom:"C5 – Mengevaluasi",kesulitan:"Sulit",indikator:"Siswa dapat mengevaluasi kesesuaian isi surat dengan tujuan penulisan.",soal:"Farhan mendapat nilai ujian yang buruk dan ingin meminta guru Bahasa Indonesia untuk memberikan kesempatan remidial. Kriteria surat yang paling efektif untuk tujuan tersebut adalah ...",options:["Menggunakan bahasa gaul agar guru merasa akrab dan mau mengabulkan permohonan","Menulis surat sangat panjang agar guru tahu betapa seriusnya niat Farhan","Menggunakan bahasa sopan dan formal, menyampaikan alasan secara jelas, serta menunjukkan komitmen untuk belajar lebih giat","Menyertakan ancaman bahwa orang tua akan complain jika tidak diberikan remidial"],kunci:"C",pembahasan:"Surat permohonan kepada guru adalah surat resmi yang harus menggunakan bahasa sopan dan formal. Efektivitas surat dinilai dari: (1) ketepatan bahasa sesuai konteks, (2) kejelasan dan kelengkapan alasan, (3) kesantunan, dan (4) menunjukkan itikad baik (komitmen belajar)."},
+  {no:22,level:"HOTS",bloom:"C5 – Mengevaluasi",kesulitan:"Sulit",indikator:"Siswa dapat mengevaluasi penggunaan bahasa dalam surat berdasarkan konteks.",soal:"Versi 1: \"Nenek tersayang, cucu merindukanmu sangat dalam. Sudah lama kita tak berjumpa.\"\n\nVersi 2: \"Dengan hormat, bersama surat ini kami sampaikan bahwa kami sangat merindukan Nenek. Demikian surat kami, atas perhatiannya kami ucapkan terima kasih.\"\n\nVersi yang lebih tepat untuk surat kepada nenek adalah ...",options:["Versi 2, karena menggunakan bahasa yang lebih formal dan sopan","Versi 1, karena surat kepada nenek adalah surat pribadi yang cocok menggunakan bahasa akrab dan hangat","Kedua versi sama baiknya tergantung selera","Versi 2 lebih baik karena menggunakan \"Dengan hormat\""],kunci:"B",pembahasan:"Surat kepada nenek adalah surat pribadi, sehingga penggunaan bahasa yang hangat, akrab, dan penuh kasih sayang (Versi 1) jauh lebih tepat dan natural. Versi 2 terlalu kaku dan formal untuk hubungan personal dengan nenek."},
+  {no:23,level:"HOTS",bloom:"C6 – Mencipta",kesulitan:"Sulit",indikator:"Siswa dapat merancang isi surat yang sesuai dengan situasi dan tujuan.",soal:"OSIS SMP Maju Bersama akan mengadakan bakti sosial ke panti asuhan. Ketua OSIS berencana menulis surat permohonan sumbangan kepada pengusaha setempat. Unsur yang WAJIB ada dalam surat tersebut adalah ...",options:["Kop surat OSIS, nomor surat, penjelasan kegiatan, rincian kebutuhan, dan harapan kontribusi","Foto kegiatan sebelumnya, daftar nama pengurus OSIS, dan jadwal kegiatan lengkap","Bahasa gaul agar pengusaha merasa relatable dengan siswa","Hanya ucapan terima kasih yang panjang"],kunci:"A",pembahasan:"Surat permohonan sumbangan yang efektif harus memuat: (1) kop surat OSIS sebagai identitas pengirim, (2) nomor surat untuk kearsipan, (3) penjelasan kegiatan, (4) rincian kebutuhan yang spesifik, dan (5) harapan kontribusi disertai cara penyaluran."},
+  {no:24,level:"HOTS",bloom:"C5 – Mengevaluasi",kesulitan:"Sulit",indikator:"Siswa dapat mengevaluasi dampak kesalahan penulisan surat resmi.",soal:"Surat undangan rapat orang tua yang dikirim sekolah tidak mencantumkan tanggal, jam, dan tempat rapat secara jelas. Dampak yang paling mungkin terjadi adalah ...",options:["Orang tua akan tetap datang karena sudah mengenal sekolah","Surat akan lebih singkat dan mudah dibaca","Orang tua kebingungan dan banyak yang tidak dapat hadir tepat waktu, sehingga rapat tidak efektif","Tidak ada dampak karena bisa ditanyakan lewat grup WhatsApp"],kunci:"C",pembahasan:"Informasi 5W+1H (What, Who, When, Where, Why, How) adalah inti surat undangan yang efektif. Tanpa tanggal, jam, dan tempat yang jelas, penerima tidak dapat merencanakan kehadiran dengan baik. Hal ini menyebabkan ketidakhadiran atau keterlambatan yang mengganggu rapat."},
+  {no:25,level:"HOTS",bloom:"C6 – Mencipta",kesulitan:"Sulit",indikator:"Siswa dapat merancang solusi komunikasi yang tepat menggunakan surat.",soal:"Kelompok pecinta lingkungan di sekolahmu ingin mengusulkan program \"Satu Siswa Satu Pohon\" kepada kepala sekolah. Strategi penulisan surat proposal yang paling tepat adalah ...",options:["Menulis surat panjang berisi keluhan tentang lingkungan sekolah yang buruk","Menyusun surat resmi yang berisi latar belakang masalah, tujuan program, rencana pelaksanaan, anggaran, dan manfaat yang akan didapat sekolah","Mengirim pesan singkat berisi emotikon pohon dan permintaan tolong","Menyebarkan poster di sekolah tanpa menulis surat kepada kepala sekolah"],kunci:"B",pembahasan:"Proposal program yang efektif harus meyakinkan pembaca dengan data dan rencana yang jelas. Surat resmi harus memuat: latar belakang, tujuan terukur, rencana pelaksanaan, estimasi anggaran, dan manfaat konkret bagi sekolah."},
+  {no:26,level:"HOTS",bloom:"C4 – Menganalisis",kesulitan:"Sulit",indikator:"Siswa dapat menganalisis kesesuaian tanda tangan dalam surat resmi.",soal:"Kepala sekolah sedang dinas luar kota dan tidak dapat menandatangani surat undangan rapat yang harus segera dikirim. Solusi yang tepat menurut tata cara surat resmi adalah ...",options:["Surat tidak perlu dikirim, tunggu kepala sekolah kembali","Wakil kepala sekolah menandatangani surat atas nama kepala sekolah dengan mencantumkan \"a.n. (atas nama)\" sebelum jabatan","Siswa menandatangani surat atas nama kepala sekolah","Surat dikirim tanpa tanda tangan"],kunci:"B",pembahasan:"Dalam tata naskah dinas, jika pejabat yang berwenang berhalangan, penandatanganan dapat dilakukan oleh pejabat yang ditunjuk dengan menggunakan kode: \"a.n.\" (atas nama) untuk pejabat yang mewakili atas perintah, \"u.b.\" (untuk beliau) untuk sub-delegasi, atau \"Plt.\" untuk pelaksana tugas sementara."},
+  {no:27,level:"HOTS",bloom:"C5 – Mengevaluasi",kesulitan:"Sulit",indikator:"Siswa dapat mengevaluasi relevansi surat dalam era digital.",soal:"Di era digital, banyak komunikasi dilakukan melalui email dan aplikasi pesan. Pernyataan yang paling tepat tentang relevansi surat resmi di era digital adalah ...",options:["Surat resmi sudah tidak relevan karena semua bisa dilakukan lewat WhatsApp","Surat resmi masih sangat relevan karena memiliki kekuatan hukum, dapat diarsipkan secara resmi, dan digunakan dalam keperluan formal yang memerlukan bukti tertulis sah","Surat resmi hanya digunakan oleh orang tua yang tidak bisa menggunakan teknologi","Email dan WhatsApp sudah sepenuhnya menggantikan surat resmi"],kunci:"B",pembahasan:"Surat resmi tetap relevan karena: (1) memiliki kekuatan hukum sebagai dokumen resmi, (2) dapat dijadikan bukti tertulis yang sah, (3) dapat diarsipkan secara sistematis, (4) menunjukkan keseriusan dan formalitas suatu komunikasi. WhatsApp tidak memiliki kekuatan hukum yang sama."},
+  {no:28,level:"HOTS",bloom:"C6 – Mencipta",kesulitan:"Sulit",indikator:"Siswa dapat membuat keputusan tepat dalam memilih jenis surat.",soal:"Rizki memiliki keperluan: 1. Memberitahu kakaknya tentang nilai bagus. 2. Memohon dispensasi ujian kepada kepala sekolah karena sakit. 3. Mengundang teman-teman ke pesta ulang tahunnya.\n\nPasangan yang tepat antara keperluan dan jenis surat adalah ...",options:["1-resmi, 2-pribadi, 3-resmi","1-pribadi, 2-resmi, 3-pribadi","Semua menggunakan surat resmi","Semua menggunakan surat pribadi"],kunci:"B",pembahasan:"Analisis: (1) Memberitahu kakak tentang nilai = hubungan personal → surat pribadi. (2) Permohonan dispensasi kepada kepala sekolah = konteks formal/kedinasan → surat resmi. (3) Undangan pesta ulang tahun kepada teman = hubungan personal/sosial → surat pribadi."},
+  {no:29,level:"HOTS",bloom:"C5 – Mengevaluasi",kesulitan:"Sulit",indikator:"Siswa dapat mengevaluasi kelengkapan dan kualitas surat resmi.",soal:"Sebuah surat resmi memiliki kop surat, tanggal, nomor, perihal, alamat tujuan, dan isi yang jelas. Namun surat tersebut tidak memiliki salam penutup dan tanda tangan kepala sekolah. Penilaian yang paling tepat adalah ...",options:["Surat tersebut sudah baik karena bagian terpentingnya (isi) sudah ada","Surat tersebut tidak lengkap dan tidak sah karena salam penutup dan tanda tangan adalah bagian wajib yang memberikan kesantunan dan legalitas surat","Salam penutup boleh tidak ada jika isinya sudah jelas","Tanda tangan tidak perlu jika sudah ada stempel sekolah"],kunci:"B",pembahasan:"Surat resmi yang lengkap dan sah harus memiliki: salam penutup (sebagai penutup yang santun), nama terang, jabatan, dan tanda tangan pengirim (sebagai bukti keabsahan dan pertanggungjawaban). Tanda tangan tidak bisa digantikan hanya dengan stempel."},
+  {no:30,level:"HOTS",bloom:"C6 – Mencipta",kesulitan:"Sulit",indikator:"Siswa dapat merancang strategi perbaikan surat yang tidak efektif.",soal:"Seorang siswa menulis surat kepada walikota untuk mengusulkan pengadaan taman baca di kelurahan. Surat tersebut ditulis hanya dalam dua kalimat tanpa kop surat, nomor, atau data pendukung. Langkah perbaikan yang PALING efektif adalah ...",options:["Memperpanjang surat dengan banyak kalimat berulang","Mengubah menjadi surat resmi yang dilengkapi dengan kop surat, nomor, data faktual tentang kebutuhan taman baca, manfaat yang konkret, dan rencana lokasi yang memungkinkan","Mengirim surat apa adanya karena yang penting niat baik","Meminta teman untuk menandatangani surat sebanyak-banyaknya"],kunci:"B",pembahasan:"Surat kepada pejabat publik harus memenuhi standar surat resmi dan memuat argumen yang kuat: (1) format resmi (kop/identitas pengirim, nomor, tanggal), (2) data faktual, (3) manfaat konkret bagi masyarakat, (4) usulan lokasi yang memungkinkan, dan (5) harapan tindak lanjut."}
+];
+
+const soalPGK = [
+  {no:31,level:"MOTS",bloom:"C4 – Menganalisis",kesulitan:"Sedang",indikator:"Siswa dapat mengidentifikasi beberapa ciri surat resmi yang benar.",soal:"Perhatikan pernyataan berikut. Pilih SEMUA pernyataan yang BENAR mengenai surat resmi!\n\n1. Surat resmi menggunakan kop surat\n2. Surat resmi boleh menggunakan bahasa gaul jika ditujukan kepada teman\n3. Surat resmi harus mencantumkan nomor surat\n4. Surat resmi dapat ditulis tanpa perihal jika isinya sudah jelas\n5. Surat resmi harus ditandatangani oleh pejabat yang berwenang",options:["A. 1, 2, dan 3","B. 1, 3, dan 5","C. 2, 3, dan 4","D. 1, 4, dan 5"],kunci:"B (pernyataan 1, 3, dan 5 BENAR)",pembahasan:"(1) BENAR – kop surat adalah ciri khas surat resmi. (3) BENAR – nomor surat wajib ada untuk kearsipan. (5) BENAR – tanda tangan pejabat berwenang memberikan legalitas. (2) SALAH – surat resmi selalu menggunakan bahasa formal. (4) SALAH – perihal wajib ada."},
+  {no:32,level:"HOTS",bloom:"C5 – Mengevaluasi",kesulitan:"Sulit",indikator:"Siswa dapat mengevaluasi bagian-bagian yang perlu diperbaiki dalam surat.",soal:"Sebuah surat resmi memiliki permasalahan:\n- Menggunakan kata \"kita\" dalam isi surat\n- Tidak ada nomor surat\n- Salam pembuka tanpa koma\n- Tanda tangan ada tapi tanpa nama terang\n- Perihal ditulis dengan huruf kecil semua\n\nBagian yang HARUS segera diperbaiki agar surat memenuhi standar resmi adalah ...",options:["A. Hanya nomor surat dan nama terang","B. Hanya salam pembuka dan perihal","C. Nomor surat, nama terang, dan perihal harus diperbaiki; \"kita\" diganti \"kami\", dan salam pembuka perlu ditambah koma","D. Semua bagian sudah benar"],kunci:"C",pembahasan:"(1) \"kita\" → \"kami\" (mewakili lembaga). (2) Nomor surat → wajib ditambahkan. (3) Salam tanpa koma → perlu ditambahkan koma. (4) Tanda tangan tanpa nama terang → wajib ada agar surat sah. (5) Perihal huruf kecil → setiap awal kata dikapitalisasi."},
+  {no:33,level:"MOTS",bloom:"C3 – Menerapkan",kesulitan:"Sedang",indikator:"Siswa dapat memilih contoh surat pribadi yang benar.",soal:"Dari daftar berikut, pilih SEMUA yang termasuk kategori surat pribadi!\n\n1. Surat dari Dina kepada sahabatnya yang pindah ke Yogyakarta\n2. Surat permohonan beasiswa dari siswa kepada dinas pendidikan\n3. Surat ucapan selamat ulang tahun kepada kakak\n4. Surat dari RT kepada warga tentang jadwal kerja bakti\n5. Surat dari anak kepada orang tuanya yang merantau",options:["A. 1, 2, dan 3","B. 2, 4, dan 5","C. 1, 3, dan 5","D. 3, 4, dan 5"],kunci:"C (nomor 1, 3, dan 5)",pembahasan:"(1) BENAR – surat kepada sahabat = pribadi. (3) BENAR – ucapan selamat kepada kakak = pribadi. (5) BENAR – surat anak kepada orang tua = pribadi. (2) Permohonan beasiswa ke dinas pendidikan = surat resmi. (4) Surat RT kepada warga = surat resmi/dinas."},
+  {no:34,level:"HOTS",bloom:"C6 – Mencipta",kesulitan:"Sulit",indikator:"Siswa dapat memilih komponen yang tepat untuk melengkapi surat permohonan.",soal:"Kelompok siswa ingin mengajukan permohonan kunjungan industri ke perusahaan teknologi. Komponen surat yang WAJIB ada adalah ... (pilih semua yang benar)\n\n1. Kop surat sekolah\n2. Foto selfie ketua kelompok\n3. Nomor surat\n4. Perihal: Permohonan Kunjungan Industri\n5. Daftar nama siswa dan guru pendamping\n6. Stiker sekolah sebagai hiasan",options:["A. 1, 2, 3, dan 4","B. 1, 3, 4, dan 5","C. 2, 4, 5, dan 6","D. 1, 2, 4, dan 6"],kunci:"B (nomor 1, 3, 4, dan 5)",pembahasan:"(1) BENAR – kop surat sekolah sebagai identitas lembaga. (3) BENAR – nomor surat untuk kearsipan. (4) BENAR – perihal agar penerima langsung memahami maksud. (5) BENAR – daftar peserta diperlukan perusahaan untuk persiapan. (2) Foto selfie tidak relevan. (6) Stiker hiasan tidak sesuai standar surat resmi."},
+  {no:35,level:"HOTS",bloom:"C5 – Mengevaluasi",kesulitan:"Sulit",indikator:"Siswa dapat mengevaluasi kebenaran pernyataan tentang perbedaan surat pribadi dan resmi.",soal:"Pilih pernyataan yang BENAR!\n\n1. Surat resmi selalu menggunakan bahasa Indonesia baku\n2. Surat pribadi tidak boleh menggunakan salam pembuka\n3. Surat resmi dapat digunakan sebagai dokumen hukum yang sah\n4. Surat pribadi boleh ditulis dengan tangan\n5. Surat resmi tidak memerlukan tanda tangan",options:["A. 1, 2, dan 4","B. 2, 3, dan 5","C. 1, 3, dan 4","D. 1, 4, dan 5"],kunci:"C (pernyataan 1, 3, dan 4 BENAR)",pembahasan:"(1) BENAR – surat resmi wajib menggunakan bahasa Indonesia baku. (2) SALAH – surat pribadi boleh menggunakan salam pembuka. (3) BENAR – surat resmi dapat berfungsi sebagai dokumen legal. (4) BENAR – surat pribadi boleh ditulis tangan. (5) SALAH – surat resmi WAJIB ditandatangani."}
+];
+
+const soalBS = [
+  {no:"36a",pernyataan:"Surat resmi harus menggunakan kop surat yang memuat identitas lembaga pengirim.",jawaban:"BENAR",alasan:"Kop surat adalah bagian yang wajib ada dalam surat resmi karena mencantumkan identitas lembaga (nama, alamat, logo, kontak) sehingga penerima mengetahui asal surat secara resmi.",level:"LOTS",bloom:"C2 – Memahami"},
+  {no:"36b",pernyataan:"Surat pribadi selalu menggunakan bahasa formal dan kaku seperti surat dinas.",jawaban:"SALAH",alasan:"Surat pribadi menggunakan bahasa yang disesuaikan dengan hubungan penulis dan penerima – bisa santai/akrab kepada teman atau lebih sopan kepada orang yang lebih tua, tetapi tidak harus kaku seperti surat dinas.",level:"LOTS",bloom:"C2 – Memahami"},
+  {no:"36c",pernyataan:"Perihal dalam surat resmi berfungsi untuk memberitahu secara singkat isi/maksud surat.",jawaban:"BENAR",alasan:"Perihal (hal) adalah ringkasan singkat tentang isi atau tujuan surat sehingga penerima dapat langsung memahami konteks surat sebelum membaca isinya secara lengkap.",level:"LOTS",bloom:"C2 – Memahami"},
+  {no:"36d",pernyataan:"Dalam surat resmi, kata ganti orang pertama yang digunakan adalah 'aku' atau 'saya'.",jawaban:"SALAH",alasan:"Dalam surat resmi yang ditulis atas nama lembaga, kata ganti orang pertama jamak yang digunakan adalah 'kami' (mewakili lembaga/instansi). Penggunaan 'aku' tidak sopan dalam konteks formal.",level:"LOTS",bloom:"C2 – Memahami"},
+  {no:"36e",pernyataan:"Surat undangan ulang tahun yang dikirim kepada teman termasuk surat pribadi.",jawaban:"BENAR",alasan:"Undangan ulang tahun kepada teman merupakan komunikasi personal antara individu, sehingga termasuk surat pribadi. Surat ini tidak mewakili lembaga dan menggunakan hubungan personal sebagai dasar komunikasi.",level:"LOTS",bloom:"C2 – Memahami"}
+];
+
+const soalEsai = [
+  {no:41,level:"MOTS",bloom:"C3 – Menerapkan",kesulitan:"Sedang",indikator:"Siswa dapat menulis surat pribadi kepada teman dengan struktur dan bahasa yang tepat.",soal:"Kamu baru saja pindah ke kota baru karena mengikuti orang tua yang dipindahtugaskan. Tulislah surat pribadi kepada sahabatmu di kota lama yang menggambarkan pengalamanmu di tempat baru, rasa rindu, dan harapanmu agar persahabatan tetap terjaga. Gunakan struktur surat pribadi yang benar!",kunci:"Struktur surat yang diharapkan:\n1. Tempat & tanggal penulisan (kanan atas)\n2. Salam pembuka yang hangat dan akrab\n3. Paragraf pembuka: menanyakan kabar sahabat\n4. Paragraf isi: menceritakan pengalaman di kota baru, rasa rindu\n5. Paragraf penutup: harapan agar persahabatan tetap terjaga\n6. Salam penutup yang personal\n7. Tanda tangan dan nama penulis",rubrik:"Rubrik Penilaian (Total 20 poin):\n• Kelengkapan struktur surat (4 poin)\n• Ketepatan penggunaan bahasa (4 poin)\n• Kesesuaian isi dengan perintah soal (4 poin)\n• Kreativitas dan kedalaman ekspresi (4 poin)\n• Kesantunan dan nilai karakter (4 poin)"},
+  {no:42,level:"HOTS",bloom:"C6 – Mencipta",kesulitan:"Sulit",indikator:"Siswa dapat menulis surat resmi permohonan kepada kepala sekolah.",soal:"Kamu adalah ketua kelas VII-B. Kelas kamu ingin mengadakan kegiatan 'Kelas Bersih dan Hijau' dengan menanam tanaman di depan kelas. Tulislah surat resmi kepada kepala sekolah untuk memohon izin dan dukungan berupa pupuk dan pot tanaman dari sekolah. Pastikan suratmu memenuhi semua komponen surat resmi!",kunci:"Komponen yang harus ada:\n1. Kop surat (nama kelas/sekolah)\n2. Nomor surat (mis: 001/VII-B/2025)\n3. Tanggal (mis: Bandung, 15 Januari 2025)\n4. Lampiran: -\n5. Perihal: Permohonan Izin dan Dukungan Kegiatan Kelas Bersih dan Hijau\n6. Alamat tujuan: Yth. Bapak/Ibu Kepala SMP...\n7. Salam pembuka: Dengan hormat,\n8. Isi: latar belakang, tujuan, permohonan, manfaat\n9. Salam penutup\n10. Nama, jabatan, tanda tangan",rubrik:"Rubrik Penilaian (Total 25 poin):\n• Kelengkapan komponen surat resmi (8 poin)\n• Ketepatan format dan penempatan bagian (5 poin)\n• Penggunaan bahasa baku dan santun (5 poin)\n• Kejelasan dan kelengkapan isi permohonan (5 poin)\n• Kerapian dan estetika penulisan (2 poin)"},
+  {no:43,level:"MOTS",bloom:"C4 – Menganalisis",kesulitan:"Sedang",indikator:"Siswa dapat menganalisis dan memperbaiki surat yang tidak sesuai kaidah.",soal:"Bacalah surat berikut, identifikasi minimal 5 kesalahan, dan tuliskan perbaikannya!\n\n---\nBandung 15 jan 25\nPerihal surat izin\nKepada kepala sekolah yang baik hati\nDi sekolah\n\nHai pak!!! saya mau minta izin tidak masuk sekolah besok karena ada keperluan keluarga yang mendadak banget. mohon diizinkan ya pak. makasih banyak pak sudah baca surat ini.\n\nHormat saya\nBudi siswa kelas 7b\n---",kunci:"Kesalahan yang ditemukan (minimal 5):\n1. Tanggal: \"15 jan 25\" → \"15 Januari 2025\" (penulisan bulan harus lengkap, tahun 4 digit)\n2. Perihal: \"perihal surat izin\" → \"Perihal: Permohonan Izin Tidak Masuk Sekolah\"\n3. Alamat tujuan: \"Kepada kepala sekolah yang baik hati\" → \"Yth. Bapak/Ibu Kepala SMP...\"\n4. Salam pembuka: \"Hai pak!!!\" → \"Dengan hormat,\"\n5. Bahasa isi: \"mendadak banget\", \"mohon diizinkan ya pak\", \"makasih\" → bahasa baku\n6. Identitas: \"Budi siswa kelas 7b\" → nama lengkap, kelas, dan NIS",rubrik:"Rubrik Penilaian (Total 15 poin):\n• Mengidentifikasi 5+ kesalahan (6 poin)\n• Ketepatan perbaikan setiap kesalahan (6 poin)\n• Kemampuan menjelaskan alasan perbaikan (3 poin)"},
+  {no:44,level:"HOTS",bloom:"C5 – Mengevaluasi",kesulitan:"Sulit",indikator:"Siswa dapat membandingkan dan mengevaluasi dua jenis surat untuk keperluan berbeda.",soal:"Jelaskan secara rinci perbedaan antara surat pribadi dan surat resmi ditinjau dari: (a) tujuan penulisan, (b) bahasa yang digunakan, (c) format/struktur, dan (d) contoh penggunaannya dalam kehidupan sehari-hari! Berikan masing-masing 2 contoh konkret.",kunci:"a) Tujuan: Pribadi (komunikasi personal, berbagi perasaan) vs Resmi (komunikasi formal, permohonan, undangan resmi)\nb) Bahasa: Pribadi (sesuai hubungan, akrab/santai) vs Resmi (bahasa Indonesia baku, EYD, kata ganti 'kami')\nc) Format: Pribadi (tempat&tanggal, salam, isi, penutup, tanda tangan) vs Resmi (kop surat, nomor, tanggal, lampiran, perihal, alamat, salam, isi, penutup, tanda tangan, nama terang)\nd) Contoh Pribadi: surat kepada teman yang pindah kota, surat kepada nenek\n   Contoh Resmi: surat undangan rapat dari sekolah, surat permohonan izin kegiatan kepada kepsek",rubrik:"Rubrik Penilaian (Total 20 poin):\n• Penjelasan tujuan penulisan (4 poin)\n• Penjelasan perbedaan bahasa (4 poin)\n• Penjelasan perbedaan format (4 poin)\n• Contoh yang tepat dan konkret (6 poin, 1,5 per contoh)\n• Kelengkapan dan kerapian jawaban (2 poin)"},
+  {no:45,level:"HOTS",bloom:"C6 – Mencipta",kesulitan:"Sulit",indikator:"Siswa dapat menulis surat resmi yang lengkap untuk keperluan nyata di lingkungan sekolah.",soal:"Kamu mewakili OSIS SMP Nusantara Bandung. Tulislah surat resmi kepada Kepala Dinas Pendidikan Kota Bandung untuk mengundang beliau hadir dalam acara 'Festival Literasi Sekolah' yang akan diadakan pada hari Sabtu, 15 Februari 2025, pukul 08.00 WIB, di Aula SMP Nusantara Bandung. Surat harus mencerminkan kemampuan menulis surat resmi yang profesional!",kunci:"Surat harus memuat:\n• Kop surat OSIS SMP Nusantara Bandung\n• Nomor: 012/OSIS/SMP-N/I/2025\n• Perihal: Undangan Menghadiri Festival Literasi Sekolah\n• Alamat: Yth. Bapak/Ibu Kepala Dinas Pendidikan Kota Bandung\n• Salam: Dengan hormat,\n• Isi: kalimat pembuka + detail acara (hari, tanggal, waktu, tempat) + harapan kehadiran\n• Detail: Sabtu, 15 Februari 2025, 08.00 WIB, Aula SMP Nusantara Bandung\n• Salam penutup, tanda tangan, nama terang, jabatan Ketua OSIS, NIS",rubrik:"Rubrik Penilaian (Total 25 poin):\n• Kelengkapan komponen surat resmi (8 poin)\n• Ketepatan informasi acara 5W+1H (5 poin)\n• Penggunaan bahasa baku dan santun (5 poin)\n• Estetika dan kerapian format (4 poin)\n• Kreativitas dalam penyampaian undangan (3 poin)"}
+];
+
+function getLevelClass(level) {
+  if (level === "LOTS") return "badge-lots";
+  if (level === "MOTS") return "badge-mots";
+  return "badge-hots";
+}
+
+function buildPGCard(s, isKomplek=false) {
+  const letters = ["A","B","C","D"];
+  let optHtml = s.options.map((opt, i) => {
+    const letter = letters[i];
+    const isCorrect = s.kunci.startsWith(letter);
+    return `<div class="option${isCorrect?' correct':''}" onclick="this.classList.toggle('correct')">
+      <div class="opt-letter">${letter}</div>
+      <div class="opt-text">${opt}</div>
+    </div>`;
+  }).join('');
+
+  return `<div class="soal-card">
+    <div class="soal-header">
+      <div class="soal-no">${s.no}</div>
+      <div class="soal-meta">
+        <div class="soal-bloom">${s.bloom}</div>
+        <div class="soal-indikator">${s.indikator}</div>
+      </div>
+      <span class="level-badge ${getLevelClass(s.level)}">${s.level} · ${s.kesulitan}</span>
+    </div>
+    <div class="soal-body">
+      <div class="soal-text">${s.soal}</div>
+      <div class="options">${optHtml}</div>
+      <div class="reveal-row">
+        <button class="btn-reveal" onclick="toggleKunci(this, '${s.kunci.replace(/'/g,"\\'")}', 'p${s.no}')">▶ Lihat Kunci</button>
+        <div class="kunci-inline" id="k-p${s.no}">
+          <span class="kunci-label">KUNCI:</span>
+          <span class="kunci-value">${s.kunci}</span>
+        </div>
+      </div>
+      <div class="pembahasan-box" id="pb-p${s.no}">
+        <div class="pembahasan-title">📚 Pembahasan</div>
+        ${s.pembahasan}
+      </div>
+    </div>
+  </div>`;
+}
+
+function buildBSCard(s) {
+  const jawaban = s.jawaban;
+  return `<div class="soal-card">
+    <div class="soal-header">
+      <div class="soal-no">${s.no}</div>
+      <div class="soal-meta">
+        <div class="soal-bloom">${s.bloom}</div>
+        <div class="soal-indikator">${s.indikator}</div>
+      </div>
+      <span class="level-badge ${getLevelClass(s.level)}">${s.level}</span>
+    </div>
+    <div class="soal-body">
+      <div class="bs-item">
+        <div class="bs-pernyataan">${s.pernyataan}</div>
+        <div class="bs-controls">
+          <button class="bs-btn bs-btn-benar" onclick="checkBS(this,'BENAR','bs${s.no}','${jawaban}')">✓ BENAR</button>
+          <button class="bs-btn bs-btn-salah" onclick="checkBS(this,'SALAH','bs${s.no}','${jawaban}')">✗ SALAH</button>
+          <span class="bs-result" id="res-bs${s.no}"></span>
+        </div>
+        <div class="pembahasan-box" id="pem-bs${s.no}">
+          <div class="pembahasan-title">📚 Alasan</div>
+          ${s.alasan}
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function buildEsaiCard(s) {
+  return `<div class="soal-card">
+    <div class="soal-header">
+      <div class="soal-no">${s.no}</div>
+      <div class="soal-meta">
+        <div class="soal-bloom">${s.bloom}</div>
+        <div class="soal-indikator">${s.indikator}</div>
+      </div>
+      <span class="level-badge ${getLevelClass(s.level)}">${s.level} · ${s.kesulitan}</span>
+    </div>
+    <div class="soal-body">
+      <div class="esai-soal">${s.soal}</div>
+      <button class="btn-reveal" onclick="toggleEsai(this,'kunci${s.no}')">▶ Lihat Kunci &amp; Rubrik</button>
+      <div class="esai-rubrik" id="kunci${s.no}" style="display:none;">
+        <div class="esai-rubrik-title">🔑 Kunci Jawaban</div>
+        <div class="kunci-esai" style="margin-bottom:14px;">${s.kunci}</div>
+        <div class="esai-rubrik-title" style="color:var(--gold)">📋 Rubrik Penilaian</div>
+        <div class="kunci-esai" style="color:var(--text-muted);">${s.rubrik}</div>
+      </div>
+    </div>
+  </div>`;
+}
+
+// Render PG
+document.getElementById('pg-container').innerHTML = soalPG.map(s => buildPGCard(s)).join('');
+// Render PGK
+document.getElementById('pgk-container').innerHTML = soalPGK.map(s => buildPGCard(s, true)).join('');
+// Render BS
+document.getElementById('bs-container').innerHTML = soalBS.map(s => buildBSCard(s)).join('');
+// Render Esai
+document.getElementById('esai-container').innerHTML = soalEsai.map(s => buildEsaiCard(s)).join('');
+
+function toggleKunci(btn, kunci, id) {
+  const kEl = document.getElementById('k-' + id);
+  const pEl = document.getElementById('pb-' + id);
+  const showing = kEl.style.display === 'flex';
+  kEl.style.display = showing ? 'none' : 'flex';
+  pEl.classList.toggle('open', !showing);
+  btn.textContent = showing ? '▶ Lihat Kunci' : '▼ Sembunyikan';
+}
+
+function checkBS(btn, pilihan, id, benar) {
+  const parent = btn.parentElement;
+  parent.querySelectorAll('.bs-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  const res = document.getElementById('res-' + id);
+  const pem = document.getElementById('pem-' + id);
+  const benarEl = document.getElementById('res-' + id);
+  const isCorrect = pilihan === benar;
+  res.className = 'bs-result show ' + (isCorrect ? 'benar' : 'salah');
+  res.textContent = isCorrect ? '✓ Benar!' : '✗ Salah! Jawaban: ' + benar;
+  pem.classList.add('open');
+}
+
+function toggleEsai(btn, id) {
+  const el = document.getElementById(id);
+  const show = el.style.display === 'none' || el.style.display === '';
+  el.style.display = show ? 'block' : 'none';
+  btn.textContent = show ? '▼ Sembunyikan Kunci & Rubrik' : '▶ Lihat Kunci & Rubrik';
+}
+
+function showSection(name) {
+  document.querySelectorAll('.section-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('panel-' + name).classList.add('active');
+  const tabs = document.querySelectorAll('.nav-tab');
+  const map = {pg:0, pgk:1, bs:2, esai:3, kunci:4, rekap:5};
+  tabs[map[name]].classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+</script>
+</body>
+</html>
